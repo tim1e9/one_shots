@@ -1,10 +1,10 @@
-# one_shots
+# One Shots
 
 ## When did AI get so darn boring?
 
 Don't get me wrong, I like AI. I like building things with it. But it's just getting a little bit... boring.
 
-Actually, it's getting a whole lotta boring. Half of the tech discussions are about layoffs. The other half are chock full of people discussing tokenmaxxing, affordability, and every other dry aspect of AI. I go to sites like HuggingFace, and my eyes glaze over. (All I can think is 'I like turtles'.)
+Actually, it's getting a whole lot boring. Half of the tech discussions are about layoffs. The other half are chock full of people discussing tokenmaxxing, affordability, and every other dry aspect of AI. And I'm flooded with numbers. All kinds of numbers. I mean, I go to sites like HuggingFace, and my eyes glaze over. (All I can think is 'I like turtles'.)
 
 My goodness, I can't imagine how these folks live. What's a great meal for them - toast and a glass of tepid tap water? Sheesh!
 
@@ -27,11 +27,11 @@ So with that as context, let’s change things up. Maybe we can experience brief
 
 ## Enter One Shots
 
-Here's the idea: Dream up something. It could be a little arcade game, a 3D print model, or even a short song or movie. Describe it in one prompt. Hand it to an AI and see what comes back. Enjoy what it creates. Share it with friends and family. Spread happiness and fun.
+Here's the idea: Dream up something. It could be a little arcade game, a 3D print model, or even a mobile app. Describe it in one prompt. Hand it to an AI and see what comes back. Enjoy what it creates. Share it with friends and family. Spread happiness and fun.
 
 It's that simple.
 
-My first one shot was "Swim Home". (Without going into detail, let's just say it was insipred by real events.) You jump off a boat, dodge sharks, and pick up trash (beer cans, vapes, etc.) on your way back to the Florida shore. I spent a morning building it with Codex. It was pretty enjoyable, so I wanted to do more. I asked Codex to generate a prompt from what we had built, and then gave the prompt to a few other models in fresh sessions. To my great surprise, several made playable games from that single prompt. Two made versions I liked better than mine.
+My first one shot was "Swim Home". (Without going into detail, let's just say it was insipred by real events.) You jump off a boat, dodge sharks, and pick up trash (beer cans, vapes, etc.) on your way back to the Florida shore. I spent a morning building it with Codex. It was pretty enjoyable, so I wanted to do more. I asked Codex to generate a prompt from what we had built, and I then gave the prompt to a few other models in fresh sessions. To my great surprise, several made playable games from that single prompt. Two made versions I liked better than mine.
 
 ## Technical Details
 
@@ -51,17 +51,27 @@ For `swim_home`, I used the following:
 - Model: several, including codex, several from openrouter, and even ollama and strata
 - Language / runtime: C and `sdl3`, but only because I want to eventually build an ESP32-based handheld for gameplay.
 
-In the future, it would be great to get rid of this, but I'm not there yet. Any suggestions? :-) 
+In the future, it would be great to get rid of this, but I'm not there yet. I am, however, accepting suggestions.
+
 
 ## What can someone get out of a one shot?
 
-The sky is the limit, but here are a few screen shots of `swim_home`.
+Well, that's a darn good question! It's also an unanswered one. I've been pleasantly surprised with many of the shots.
+And it's fun to see the different output from the various models: Instead of staring at a bunch of numbers, you can actually
+"feel" how differently the models are performing. (This was pretty overwhelming for me personally. I'm still pretty surprised
+by the experience.)
 
-```
-TODO...
-```
+But rather than read a bunch of attestations, why not just check them out? I've included a section in each one shot's README
+which includes the results of a few of my runs. Some are good. Some aren't. That probably has a lot to do with tuning. And
+now that I can tell better from worse, tuning has become fun again. (Well, kinda fun again.)
 
+So back to the question: What can you get with a one shot? Some pretty decent stuff, at least that's what I think. But hey,
 I'm sure you can create something far better!
+
+One more item to consider: Although this repo contains one shots, most of them weren't decent one shots on the first try. I
+had to iterate several times in order to feed the right information to the model(s). I'm sharing this in case you try this
+on your own and are disappointed with the initial results. So even though it sounds odd, there's value in making several
+iterations of your one shot. YMMV.
 
 ## Now it's your turn...
 
