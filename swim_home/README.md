@@ -2,6 +2,30 @@
 
 Swim from a boat off the Florida coast to a sandy beach, picking up floating trash and dodging rocks, motorboats, and sharks along the way. This one shot asks for a native Mac arcade game with repeatable courses, original retro art and sound, and at least one reason to give sea turtles some room.
 
+## Sample Results
+
+Twenty seconds of gameplay from each run on Difficult, captured at 10 frames per second. All five runs use seed `42`.
+
+### `codex-gpt-6.1-sol`
+
+![Swim Home gameplay with a blocky swimmer, a dive meter, and motorboats crossing the water](./media/codex-gpt-6.1-sol.webp)
+
+### `codex-gpt-6.2-sol`
+
+![Swim Home gameplay with shark pursuit markers, a northward progress counter, and buoy-marked boat lanes](./media/codex-gpt-6.2-sol.webp)
+
+### `openrouter-claude-fable-5.2`
+
+![Swim Home gameplay with shaded rocks, a distance-to-beach counter, and a warning from a sea turtle](./media/openrouter-claude-fable-5.2.webp)
+
+### `openrouter-kimi-k3`
+
+![Swim Home gameplay with bands of turquoise water and a trash counter along the bottom](./media/openrouter-kimi-k3.webp)
+
+### `strata-iq1_m-qwen-flash-next`
+
+![Swim Home gameplay with diagonal waves, a progress bar on the left, and a clock in the lower right](./media/strata-iq1_m-qwen-flash-next.webp)
+
 ## Before you start
 
 - Install Pi and check it with `pi --version` in Terminal. Pi is the harness, the program that lets the AI model create files and run build commands on your Mac. You'll also need a model account or API key. [Pi quickstart](https://docs.pi.dev/latest/quickstart)

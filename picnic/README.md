@@ -2,6 +2,26 @@
 
 Everyone else went for a swim, and you got stuck guarding lunch. This one shot asks a model to make a retro browser arcade game where you shoo seagulls, beach bums, and raccoons and flick away bird droppings before they spoil the food.
 
+## Sample Results
+
+Twenty seconds of Hard-mode gameplay from each run, captured at 10 frames per second.
+
+### `codex-gpt-6.1-sol`
+
+![Picnic gameplay with a beachside picnic table and a scoreboard above the playfield](./media/codex-gpt-6.1-sol.webp)
+
+### `codex-gpt-6.2-sol`
+
+![Picnic gameplay in a dark arcade cabinet with score, time, and food-loss counters](./media/codex-gpt-6.2-sol.webp)
+
+### `openrouter-kimi-k3`
+
+![Picnic gameplay in a pixel-art beach scene with the score and countdown inside the game screen](./media/openrouter-kimi-k3.webp)
+
+### `strata-iq1_m-qwen-flash-next`
+
+![Picnic gameplay in Strata's pixel-art beach scene with the player guarding four picnic foods](./media/strata-iq1_m-qwen-flash-next.webp)
+
 ## Before you start
 
 - Install Pi and run `pi --version` in your terminal to check the installation. Pi gives your chosen AI model a way to write files and run checks on your computer. [Pi quickstart](https://docs.pi.dev/latest/quickstart)
