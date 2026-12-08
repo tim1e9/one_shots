@@ -6,6 +6,10 @@ You took a date out on the bay and forgot the drain plug. This one shot asks for
 
 Twenty seconds of Advanced gameplay from each run, captured at 10 frames per second from the macOS Metal builds.
 
+### `codex-gpt-6.2-astra`
+
+![Boat Plug chase view following the Sunbird through Heron Narrows past sailboats and under a bridge, with a channel chart and hull-water gauge](./media/codex-gpt-6.2-astra.webp)
+
 ### `codex-gpt-6.2-sol`
 
 ![Boat Plug gameplay from behind an orange speedboat crossing choppy water, with a bilge gauge and bay chart](./media/codex-gpt-6.2-sol.webp)
