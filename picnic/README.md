@@ -14,6 +14,10 @@ Twenty seconds of Hard-mode gameplay from each run, captured at 10 frames per se
 
 ![Picnic gameplay in a dark arcade cabinet with score, time, and food-loss counters](./media/codex-gpt-6.2-sol.webp)
 
+### `ollama-qwen3.8-27b`
+
+![Picnic Panic gameplay with a scanline effect, food icons in the scoreboard, and threats approaching a wooden table](./media/ollama-qwen3.8-27b.webp)
+
 ### `openrouter-kimi-k3`
 
 ![Picnic gameplay in a pixel-art beach scene with the score and countdown inside the game screen](./media/openrouter-kimi-k3.webp)
@@ -21,6 +25,10 @@ Twenty seconds of Hard-mode gameplay from each run, captured at 10 frames per se
 ### `strata-iq1_m-qwen-flash-next`
 
 ![Picnic gameplay in Strata's pixel-art beach scene with the player guarding four picnic foods](./media/strata-iq1_m-qwen-flash-next.webp)
+
+### `webchat-claude-sonnet-5.5`
+
+![Picnic gameplay with a yellow arcade border and the player shooing threats from a red checkered picnic table](./media/webchat-claude-sonnet-5.5.webp)
 
 ## Before you start
 
@@ -44,3 +52,7 @@ Twenty seconds of Hard-mode gameplay from each run, captured at 10 frames per se
 2. Start on Easy. Move both ways along the table, then use the action control in each direction. Check that tall beach bums and low raccoons are easy to tell apart. Listen for the seagull cue and see whether you can react in time.
 3. Watch the score, countdown, and food-loss counter. A successful shoo or flick should add one point. Let three food items get stolen or spoiled to check the loss screen, then try to survive the timer. Zero losses should give you a perfect win.
 4. Try Medium and Hard to see whether the threats overlap more. Ask a friend to play one round without coaching and see how quickly they figure out the controls.
+
+## Build from a Web Prompt
+
+Please read the description below and take the appropriate actions. The output should be a single file - index.html - which contains the full functionality of what's described below:

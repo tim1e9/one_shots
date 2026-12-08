@@ -13,8 +13,7 @@ I'm trying to figure something out... Does anyone still like to have fun?
 
 ## There's no time for fun - AI IS GOING TO KILL US!
 
-I hear a lot about how AI is going to be the end of civilization. And to be clear: I have no data to refute that position.
-But over time, I've found that my feelings can best be represented by a famous soliloquy from cinematic history...
+I hear a lot about how AI is going to be the end of civilization. And to be clear: I have no data to refute that position. But over time, I've found that my feelings can best be represented by a famous soliloquy from cinematic history...
 
 > "I GOT NEWS FOR YA, PAL. THEY'RE GONNA NAIL US NO MATTER WHAT WE DO. SO WE MIGHT AS WELL HAVE A GOOD TIME!"
 > - Brother Otter
@@ -31,7 +30,7 @@ Here's the idea: Dream up something. It could be a little arcade game, a 3D prin
 
 It's that simple.
 
-My first one shot was "Swim Home". (Without going into detail, let's just say it was insipred by real events.) You jump off a boat, dodge sharks, and pick up trash (beer cans, vapes, etc.) on your way back to the Florida shore. I spent a morning building it with Codex. It was pretty enjoyable, so I wanted to do more. I asked Codex to generate a prompt from what we had built, and I then gave the prompt to a few other models in fresh sessions. To my great surprise, several made playable games from that single prompt. Two made versions I liked better than mine.
+My first one shot was "Swim Home". (Without going into detail, let's just say it was insipred by real events.) You jump off a boat, dodge sharks, and pick up trash (beer cans, vapes, etc.) on your way back to the Florida shore. I spent a morning building it with Codex. It was pretty enjoyable, so I wanted to do more. I asked Codex to generate a prompt from what we had built, and I then gave the prompt to a few other models in fresh sessions. To my great surprise, several made playable games from that single prompt. Two made versions I liked better than my original build.
 
 ## Technical Details
 
@@ -53,25 +52,21 @@ For `swim_home`, I used the following:
 
 In the future, it would be great to get rid of this, but I'm not there yet. I am, however, accepting suggestions.
 
+**NOTE:** The one shot named `picnic` can be run in a chat window. I generally include an instruction such as this:
+```
+Please read the description below and take the appropriate actions. The output should be a single file - index.html - which contains the full functionality of what's described below:
+```
 
 ## What can someone get out of a one shot?
 
 Well, that's a darn good question! It's also an unanswered one. I've been pleasantly surprised with many of the shots.
-And it's fun to see the different output from the various models: Instead of staring at a bunch of numbers, you can actually
-"feel" how differently the models are performing. (This was pretty overwhelming for me personally. I'm still pretty surprised
-by the experience.)
+And it's fun to see the different output from the various models: Instead of staring at a bunch of numbers, you can actually "feel" how differently the models are performing. (This was pretty overwhelming for me personally. I'm still pretty surprised by the experience.)
 
-But rather than read a bunch of attestations, why not just check them out? I've included a section in each one shot's README
-which includes the results of a few of my runs. Some are good. Some aren't. That probably has a lot to do with tuning. And
-now that I can tell better from worse, tuning has become fun again. (Well, kinda fun again.)
+But rather than read a bunch of attestations, why not just check them out? I've included a section in each one shot's README which includes the results of a few of my runs. Some are good. Some aren't. That probably has a lot to do with tuning. And now that I can tell better from worse, tuning has become fun again. (Well, kinda fun again.)
 
-So back to the question: What can you get with a one shot? Some pretty decent stuff, at least that's what I think. But hey,
-I'm sure you can create something far better!
+So back to the question: What can you get with a one shot? Some pretty decent stuff, at least that's what I think. But hey, I'm sure you can create something far better!
 
-One more item to consider: Although this repo contains one shots, most of them weren't decent one shots on the first try. I
-had to iterate several times in order to feed the right information to the model(s). I'm sharing this in case you try this
-on your own and are disappointed with the initial results. So even though it sounds odd, there's value in making several
-iterations of your one shot. YMMV.
+One more item to consider: Although this repo contains one shots, most of them weren't decent one shots on the first try. I had to iterate several times in order to feed the right information to the model(s). I'm sharing this in case you try this on your own and are disappointed with the initial results. So even though it sounds odd, there's value in making several iterations of your one shot. YMMV.
 
 ## Now it's your turn...
 
@@ -79,7 +74,7 @@ But yeah, enough of my yammering... This isn't about me. Try it on your own. Sen
 
 You can find my first game here - [swim_home](./swim_home/PROMPT.md). You should be able to feed this into your favorite AI model and get a working game. And from there, you can create something that's even more fun. 
 
-By the way, if you look closely, you'll see that my game has a sea turtle, because, you know... I like turtles.
+By the way, if you look closely, you'll see that my game has sea turtles, because, you know... I like turtles.
 
 What can you make?
 

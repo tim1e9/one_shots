@@ -1,80 +1,32 @@
-## Beach Block (or beach box)
+# Beach Block — one-shot build
 
+Build an original printable beach kit for a Bambu Lab P2S with a 0.4 mm nozzle. Use PETG as the default for the rigid parts. Design for a 256 × 256 × 256 mm build volume and leave room for plate restrictions and any brim or supports.
 
-## Goal
+FreeCAD is installed. Use it to build the editable models and export the STLs. Before designing the full kit, verify that you can run FreeCAD
 
-You are being asked to develop 3D printable model files (.stl) for a project. I will describe the project below.
-My target platform for printing is the Bambu P2S with AMS2. Whatever you build must be printable on that machine.
+## Start with the tools
 
+Model one shovel and the rake first. Inspect the exported geometry from above and from the side. Fix any missed checks below before making the second shovel or the case. Simple CAD shapes are fine. Use supports if needed.
 
-## Overview
+**Shovels.** Make two 180–200 mm tools with the same rounded handle design. Make one blade about 65–75 mm wide for scooping and the other about 45–55 mm wide for digging. Use a recognizable shovel shape: a distinct grip and neck, then a broad blade with a rounded, blunt front.
 
-We are going to create something called a "beach block". It is an enclosure that contains plastic toys that children can
-play with at the beach.
+- Make the blade a shallow, open-front scoop. Halfway along the blade, aim for the inside floor at the center to sit 5–8 mm below the inside edges. Blend the raised sides down toward the front so sand can slide out.
+- Aim for a 2.5–3 mm blade wall and a 1.5–2 mm front lip with a rounded edge. Keep the underside close to the shape of the inside so the blade stays thin. Blend a small reinforcement into the back of the blade where it meets the handle.
+- Check one cross-section across each blade. Measure the inside depth and wall thickness in the exported part so you can tell whether the blade is actually a scoop.
 
-The box has two connectors for a strap, which can go over your shoulder. The box has room within it for a number of companion
-toys which are part of this project:
-- Two sand shovels. 
-- 4-5 small shapes that can be filled with sand and pressed onto the beach to make handy shapes. (Let's call them: Sand shapes)
-  The theme of these shapes is the beach, so it should be things like: Shells, dolphin, fish, and sea horses.
-- A rectangular sand bucket. The bucket contains a strap (printed separately), so it can be carried to the water and back
-  to a family's play area. Depending on size requirements, this bucket can be collapsible to fit into the block.
-- A sifter. Children can put sand and shells on it and sift out the shells to create a collection.
-- A small rake for putting designs into the sand.
+**Rake.** Make a handheld pull rake, roughly 150–175 mm long and 65–80 mm wide. Give it a crossbar and five separate, blunt-ended teeth that bend down toward the sand.
 
-In addition, the container (or block) can be transformed into a small table by adding four legs to it. The legs should be
-detachable and stored within the block. The table should be strong enough to handle a drink and a plate of food, but not
-extreme amounts of weight.
+- Leave about 6–9 mm of open space between neighboring teeth. At the tips, aim for 12–18 mm of drop below the lowest part of the crossbar in the working position.
+- Check the side view with the handle held at a comfortable upward angle. Put a line representing the sand just above the tips. The tips should reach into the sand while the crossbar stays clear. From the front, check that all five tips reach the same depth and can leave five separate grooves.
 
-The whole point of this is to allow a parent to place a number of play toys within the block and easily transport them to the beach.
+The ranges above are starting targets. If you change one, explain the reason and check that the tool can still do the intended job.
 
-This block and the parts are obviously meant to be used in the sun at the beach, so please recommend an appropriate type
-of filament.
+## Finish the kit
 
-Consider other products in this space, and review common conventions for how things are modeled or even sold. However, I still
-am requesting a unique design.
+Make a shoulder-carry case with two strap attachment points and a lid that stays closed while carried. Add four removable legs so it can serve as a low table for a drink and a plate. Add a rectangular water bucket with a separate printable handle strap, a handheld sifter, and four recognizable beach-themed sand molds that lift straight off damp sand. Fit the tools, legs, and toys inside with the lid closed. Use a packing sketch or a CAD view to show where everything goes. Skip decorative extras for this run.
 
-The block should be closeable, so that the contents do not spill out when in transit. I will leave the exact mechanism for this
-to you, but once the block is closed, it should not easily open on its own.
+## Deliver
 
-
-## Dimensions
-
-My print plate is a standard Bambu P2S plate. Please retrieve from the internet the detailed specifications. These will help
-dictate the sizing of everything else.
-
-Please also consider parameterized size settings so that I can make things larger, such as by 150% or 200% etcetera.
-I would obviously need another printer if I make this larger. I will not be doing that now, but I might pluck out an
-individual piece and make it larger for a completely separate purpose. The key is this: please use editable parametric
-source when designing the pieces.
-
-- Each shovel should be about 180 - 200 mm in length. The width and depth are variable, but should keep things in proportion.
-- Small shapes can be smaller - perhaps 60 - 100 mm in width and depth. Height should probably be less
-- The sand bucket may need to be collapsible. Instead of giving specific dimensions, I will say that it should take up the
-  remainder of the room in the block after all the other pieces have been accounted for.
-- The outter block should be as big as possible, but still fit comfortably on the printer. It may need to be printed on
-  multiple plates and then assembled.
-
-
-## Instructions Sheet
-
-You must also generate a document titled INSTRUCTIONS.md. The purpose of this document is to:
-- Describe what each piece is
-- Describe how to print the models
-- Describe how to assemble the box
-- Describe how to fit all of the pieces into the box
-- List any prerequisites, such as glue, string, or a strap
-- Describe each filament required, including color, type of filament, and estimated amount (weight) required (in grams)
-- Describe which stretch goals were implemented and which were deferred.
-
-
-## Stretch Goals
-
-Most printed plastic is boring and uninspired. I am asking you to make this a bit more exciting than the standard fare offered
-from a big box store. I am looking to be surprised, but here are some examples of what might be interesting:
-- Unique sand shapes that are native to southwest Florida
-- The ability to label a couple of things. This can either be raised (and attached with glue), or part of the overall print.
-- A toy that no one has ever considered for the beach.
-
-Beyond this, it would be ideal if all of the individual .stl plates could be combined into a single Bambu ".3mf" file. This
-is not a hard requirement, but it is desirable.
+- Editable parametric CAD and named STL files for the printable parts. Check that each exported part is a closed mesh and fits the target plate in its intended orientation.
+- A short `INSTRUCTIONS.md` with print orientations, supports where needed, assembly and packing, supplies, estimated filament use, and a brief PETG vs. ASA comparison for sun, heat, water, and print difficulty. If you choose a flexible filament for the strap, say how to feed it. Include a small table of the measured shovel and rake checks. Report what you could verify and what needs a physical test.
+- A combined Bambu Studio 3MF only if you can reopen it and verify the plates and settings in Bambu Studio. If unavailable, deliver the STLs with plate and orientation notes.

@@ -2,6 +2,26 @@
 
 You took a date out on the bay and forgot the drain plug. This one shot asks for a native 3D arcade game where you race a flooding boat through Florida chop and traffic back to the ramp before the water reaches the battery.
 
+## Sample Results
+
+Twenty seconds of Advanced gameplay from each run, captured at 10 frames per second from the macOS Metal builds.
+
+### `codex-gpt-6.2-sol`
+
+![Boat Plug gameplay from behind an orange speedboat crossing choppy water, with a bilge gauge and bay chart](./media/codex-gpt-6.2-sol.webp)
+
+### `openrouter-claude-sonnet-5.5`
+
+![Boat Plug gameplay from behind a white dashboard and steering wheel, passing other boats and a red buoy](./media/openrouter-claude-sonnet-5.5.webp)
+
+### `openrouter-gemini-4-neon`
+
+![Boat Plug cockpit view approaching a bridge with a patrol pursuit warning and a channel map](./media/openrouter-gemini-4-neon.webp)
+
+### `openrouter-kimi-k3`
+
+![Boat Plug chase view with channel markers, a bridge ahead, and an overhead map](./media/openrouter-kimi-k3.webp)
+
 ## Before you start
 
 - Install Pi and run `pi --version` in your terminal. Pi lets your chosen model write the game files and run the build on your computer. Have a model account or API key ready. [Pi quickstart](https://docs.pi.dev/latest/quickstart)

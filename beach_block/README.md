@@ -2,6 +2,28 @@
 
 Beach Block is a 3D-printable carry box for a day at the beach. The prompt asks for two shovels, sand molds, a bucket, a sifter, and a rake that pack inside a latching box, plus four removable legs that turn the box into a small table.
 
+## Sample Results
+
+Still previews from the four CAD runs. Colors distinguish parts and can be changed when printing.
+
+### `codex-gpt-6.2-astra`
+
+The **Shoal Box** uses plug-in feet, a removable tool deck, and a bucket that holds four sea-life molds. The two top views show what fits beneath the deck and how the shovels and rake sit above it. [Packing sheet](./media/codex-gpt-6.2-astra-packing.png)
+
+![Shoal Box overview showing the table, bucket with its handle, sieve, shovels, rake, and four sea-life molds](./media/codex-gpt-6.2-astra.jpg)
+
+### `codex-gpt-6.2-sol`
+
+![The rounded carry case on four screw-in legs alongside a view of the packed case with its lid removed](./media/codex-gpt-6.2-sol.jpg)
+
+### `openrouter-gemini-4-neon`
+
+![The assembled table beside two shovels, a rake, a bucket, a sifter, a flat strap, and four sand molds](./media/openrouter-gemini-4-neon.jpg)
+
+### `strata-iq1_m-qwen-flash-next`
+
+![The tall case in table mode on telescoping legs alongside a view of the nested bucket and upright tools inside](./media/strata-iq1_m-qwen-flash-next.jpg)
+
 ## Before you start
 
 - Install Pi and check it with `pi --version` in your terminal. Pi lets your chosen AI model create files and run any tools it needs to export the parts. Have an account or API key for a coding model. [Pi quickstart](https://docs.pi.dev/latest/quickstart)
