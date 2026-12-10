@@ -4,7 +4,7 @@ Swim from a boat off the Florida coast to a sandy beach, picking up floating tra
 
 ## Sample Results
 
-Twenty seconds of gameplay from each run on Difficult, captured at 10 frames per second. All five runs use seed `42`.
+Twenty seconds of gameplay from each run on Difficult, captured at 10 frames per second. Every run uses seed `42`.
 
 ### `codex-gpt-6.1-sol`
 
@@ -25,6 +25,10 @@ Twenty seconds of gameplay from each run on Difficult, captured at 10 frames per
 ### `strata-iq1_m-qwen-flash-next`
 
 ![Swim Home gameplay with diagonal waves, a progress bar on the left, and a clock in the lower right](./media/strata-iq1_m-qwen-flash-next.webp)
+
+### `webchat-claude-sonnet-5.5`
+
+![Swim Home gameplay with a pixel-art swimmer passing rocks and buoy-marked boat lanes, with a dive meter and beach progress bar](./media/webchat-claude-sonnet-5.5.webp)
 
 ## Before you start
 

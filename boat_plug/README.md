@@ -4,7 +4,7 @@ You took a date out on the bay and forgot the drain plug. This one shot asks for
 
 ## Sample Results
 
-Twenty seconds of Advanced gameplay from each run, captured at 10 frames per second from the macOS Metal builds.
+Twenty seconds of gameplay from each run, captured at 10 frames per second. The macOS Metal builds use Advanced. The browser build uses Hard.
 
 ### `codex-gpt-6.2-astra`
 
@@ -25,6 +25,10 @@ Twenty seconds of Advanced gameplay from each run, captured at 10 frames per sec
 ### `openrouter-kimi-k3`
 
 ![Boat Plug chase view with channel markers, a bridge ahead, and an overhead map](./media/openrouter-kimi-k3.webp)
+
+### `webchat-gpt-6.1-sol-wasm`
+
+![Boat Plug browser gameplay steering through choppy water past boats and bridges, with a bilge gauge and bay chart](./media/webchat-gpt-6.1-sol-wasm.webp)
 
 ## Before you start
 

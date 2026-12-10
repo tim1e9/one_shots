@@ -38,7 +38,7 @@ Ideally, a "one shot" should be very limited in technical know-how.
 
 In an ideal world, anyone should be able to author a one-shot. They shouldn't have to understand programming languages, game engines, or even target architectures. They should simply state what the project should do, and the system will handle the rest.
 
-I'm not quite there yet; I've had to include a small tech section. And although I'm hoping to eliminate this in the future, I presently have the following techincal requirements:
+Here's the setup I used for my first native builds.
 
 - A harness
 - A model
@@ -50,12 +50,12 @@ For `swim_home`, I used the following:
 - Model: several, including codex, several from openrouter, and even ollama and strata
 - Language / runtime: C and `sdl3`, but only because I want to eventually build an ESP32-based handheld for gameplay.
 
-In the future, it would be great to get rid of this, but I'm not there yet. I am, however, accepting suggestions.
+Since then, I found out you can make these games right in Claude or ChatGPT. I gave Claude the Swim Home prompt in its web chat, downloaded the source code it produced, and compiled it on my Mac. That whole run started in a regular chat window.
 
-**NOTE:** The one shot named `picnic` can be run in a chat window. I generally include an instruction such as this:
-```
-Please read the description below and take the appropriate actions. The output should be a single file - index.html - which contains the full functionality of what's described below:
-```
+Then I asked ChatGPT to build Boat Plug for the browser. I figured I'd get a WebAssembly file to wire up. What I got was one HTML file with WebAssembly already built in. I downloaded it, opened it in my browser, and played.
+
+If you want to try this yourself, paste a game prompt into Claude or ChatGPT and ask for a single, self-contained HTML file you can download and open. If the prompt specifies a native build, swap those instructions for the HTML request.
+
 
 ## What can someone get out of a one shot?
 
