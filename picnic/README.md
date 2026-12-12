@@ -14,6 +14,10 @@ Twenty seconds of Hard-mode gameplay from each run, captured at 10 frames per se
 
 ![Picnic gameplay in a dark arcade cabinet with score, time, and food-loss counters](./media/codex-gpt-6.2-sol.webp)
 
+### `codex-gpt-6.3-astra`
+
+![Picnic gameplay with a red-capped player guarding a checkered table as a seagull swoops in between palm trees](./media/codex-gpt-6.3-astra.webp)
+
 ### `ollama-qwen3.8-27b`
 
 ![Picnic Panic gameplay with a scanline effect, food icons in the scoreboard, and threats approaching a wooden table](./media/ollama-qwen3.8-27b.webp)
