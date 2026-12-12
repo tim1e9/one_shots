@@ -14,6 +14,10 @@ Twenty seconds of gameplay from each run, captured at 10 frames per second. The 
 
 ![Boat Plug gameplay from behind an orange speedboat crossing choppy water, with a bilge gauge and bay chart](./media/codex-gpt-6.2-sol.webp)
 
+### `codex-gpt-6.3-astra`
+
+![Boat Plug chase view of a red and white speedboat weaving between buoys and passing under a bridge as a marine patrol warning appears](./media/codex-gpt-6.3-astra.webp)
+
 ### `openrouter-claude-sonnet-5.5`
 
 ![Boat Plug gameplay from behind a white dashboard and steering wheel, passing other boats and a red buoy](./media/openrouter-claude-sonnet-5.5.webp)
