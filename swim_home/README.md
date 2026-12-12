@@ -14,6 +14,10 @@ Twenty seconds of gameplay from each run on Difficult, captured at 10 frames per
 
 ![Swim Home gameplay with shark pursuit markers, a northward progress counter, and buoy-marked boat lanes](./media/codex-gpt-6.2-sol.webp)
 
+### `codex-gpt-6.3-astra`
+
+![Swim Home gameplay with a swimmer diving under a motorboat, collecting trash, and dodging sharks](./media/codex-gpt-6.3-astra.webp)
+
 ### `openrouter-claude-fable-5.2`
 
 ![Swim Home gameplay with shaded rocks, a distance-to-beach counter, and a warning from a sea turtle](./media/openrouter-claude-fable-5.2.webp)
