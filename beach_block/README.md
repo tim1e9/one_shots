@@ -2,6 +2,10 @@
 
 Beach Block is a 3D-printable carry box for a day at the beach. The prompt asks for two shovels, sand molds, a bucket, a sifter, and a rake that pack inside a latching box, plus four removable legs that turn the box into a small table.
 
+<img src="./media/beach_block_printed.jpg" width="480" alt="3D-printed Beach Block standing on its legs with four blue sand molds on the orange lid, a gray sifter, two orange shovels, and a rake">
+
+*I printed this Beach Block from the GPT‑6.2 Astra run.*
+
 ## Sample Results
 
 Still previews from the four CAD runs. Colors distinguish parts and can be changed when printing.
